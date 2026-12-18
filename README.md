@@ -16,7 +16,7 @@ Não contém dado, senha nem chave. Os exemplos de resultado são fictícios.
 ```bash
 mkdir -p ~/.claude/skills
 curl -L https://github.com/Brunotlps/listas-showfair/releases/latest/download/listas-showfair.zip -o /tmp/listas-showfair.zip
-unzip -o /tmp/listas-showfair.zip -d ~/.claude/skills/
+python3 -m zipfile -e /tmp/listas-showfair.zip ~/.claude/skills/
 ```
 
 ## O que mais é preciso
